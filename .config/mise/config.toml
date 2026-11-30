@@ -10,6 +10,7 @@ azure-cli = { version = "2.93.0", uvx_args = "--python 3.14" } # pymsalruntime h
 gum = "2.0.2"
 worktrunk = "0.83.0"
 tflint = "0.66.0"
+tf-summarize = "latest"
 pi = "1.6.0"
 fd = "10.5.2"
 bat = "0.26.1"

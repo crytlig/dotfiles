@@ -1509,6 +1509,52 @@ checksum_source = "mise-versions"
 url = "https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.2/terragrunt_windows_amd64.exe.tar.gz"
 url_api = "https://api.github.com/repos/gruntwork-io/terragrunt/releases/assets/735923751"
 
+[[tools.tf-summarize]]
+version = "0.3.20"
+backend = "aqua:dineshba/tf-summarize"
+specifiers = ["latest"]
+
+[tools.tf-summarize."platforms.linux-arm64"]
+checksum = "sha256:c2007ade5045f99571e30415f84dbf26279de6f35683177284b5543832151854"
+checksum_source = "mise-versions"
+url = "https://github.com/dineshba/tf-summarize/releases/download/v0.3.20/tf-summarize_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/dineshba/tf-summarize/releases/assets/366544264"
+
+[tools.tf-summarize."platforms.linux-arm64-musl"]
+checksum = "sha256:c2007ade5045f99571e30415f84dbf26279de6f35683177284b5543832151854"
+checksum_source = "mise-versions"
+url = "https://github.com/dineshba/tf-summarize/releases/download/v0.3.20/tf-summarize_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/dineshba/tf-summarize/releases/assets/366544264"
+
+[tools.tf-summarize."platforms.linux-x64"]
+checksum = "sha256:6ab68aad6200586ee983e8112b67aa2050c61dc6e67182dbb287b30c7a97c9a8"
+checksum_source = "mise-versions"
+url = "https://github.com/dineshba/tf-summarize/releases/download/v0.3.20/tf-summarize_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/dineshba/tf-summarize/releases/assets/366544253"
+
+[tools.tf-summarize."platforms.linux-x64-musl"]
+checksum = "sha256:6ab68aad6200586ee983e8112b67aa2050c61dc6e67182dbb287b30c7a97c9a8"
+checksum_source = "mise-versions"
+url = "https://github.com/dineshba/tf-summarize/releases/download/v0.3.20/tf-summarize_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/dineshba/tf-summarize/releases/assets/366544253"
+
+[tools.tf-summarize."platforms.macos-arm64"]
+checksum = "sha256:5ed7dd89adf37c93daec96d8c0ea9a05c1d8d27d1be87c4a2ceab69cbf81ca49"
+url = "https://github.com/dineshba/tf-summarize/releases/download/v0.3.20/tf-summarize_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/dineshba/tf-summarize/releases/assets/366544255"
+
+[tools.tf-summarize."platforms.macos-x64"]
+checksum = "sha256:f3ac9c5b835b1a6a8465aa7d8f4e2e55f5062c8e7e46620b21f1804211e51389"
+checksum_source = "mise-versions"
+url = "https://github.com/dineshba/tf-summarize/releases/download/v0.3.20/tf-summarize_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/dineshba/tf-summarize/releases/assets/366544259"
+
+[tools.tf-summarize."platforms.windows-x64"]
+checksum = "sha256:4184581ac8887ae7b65552607b3045c448be7fba857617524e5c3f517d588da8"
+checksum_source = "mise-versions"
+url = "https://github.com/dineshba/tf-summarize/releases/download/v0.3.20/tf-summarize_windows_amd64.zip"
+url_api = "https://api.github.com/repos/dineshba/tf-summarize/releases/assets/366544262"
+
 [[tools.tflint]]
 version = "0.66.0"
 backend = "aqua:terraform-linters/tflint"

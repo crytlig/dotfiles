@@ -82,11 +82,13 @@ delete_workflow_runs() {
     | xargs -t -I{} gh api --silent -X DELETE "/repos/$owner/$repo/actions/runs/{}" || error_exit "Failed to delete workflow run."
 }
 
-qme() {
-    if [ -z $1 ]; then
-        echo 'need arg for question'
-        return
-    fi
+chat() {
+    local harness="pi"
+    if [[ $(whoami) == "clr" ]]; then
+        harness="claude"
+    fi;
 
-    pi --model "openrouter/free" -p "$1"
+    local dir=~/repos/chat
+    mkdir -p "$dir"
+    (cd "$dir" && "$harness")
 }
