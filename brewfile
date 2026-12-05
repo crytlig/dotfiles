@@ -15,6 +15,7 @@ brew "stow"
 brew "gnupg"
 brew "tree"
 brew "ffmpeg"
+brew "mtr"
 
 # Casks (GUI Apps)
 cask "dinky"
