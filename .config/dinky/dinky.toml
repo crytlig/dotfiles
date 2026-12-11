@@ -83,6 +83,10 @@ cmd-alt-right-bracket = 'layout tiles'
 app-id = 'com.apple.systempreferences'   # also: app-name, title (regexes), kind (normal|dialog|sheet|panel)
 run = 'layout floating'
 
+[[rules]]
+app-id = 'com.bitwarden.desktop'
+run = 'layout floating'
+
 # Push state to sketchybar. See dinky.rodeo/commands -> SketchyBar.
 # workspace-change drives the space.* items (dinky.sh); workspace-change/changing use the DINKY_* env vars.
 [hooks]
