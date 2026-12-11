@@ -50,4 +50,5 @@ neovim = "0.12.6"
 "tree-sitter" = "0.27.2"
 # LLMs
 "github:rtk-ai/rtk" = "1.2.1"
+kubeseal = "0.41.2"
 
