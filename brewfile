@@ -20,5 +20,7 @@ brew "mtr"
 # Casks (GUI Apps)
 cask "dinky"
 cask "ghostty"
+cask "rex-app"
+cask "stablyai/orca/orca"
 cask "docker-desktop"
 cask "drawio"

@@ -1,4 +1,3 @@
-
 -- Split and focus (outside any mode, for speed)
 rex.bind("alt+\\", "pane.split", { direction = "right" })
 rex.bind("alt+shift+\\", "pane.split", { direction = "down" })
@@ -17,7 +16,7 @@ rex.bind("pane/enter", "client.mode.exit")
 
 -- Leave pane mode, then run a pane action. Used for one-shot actions,
 -- so text fields (rename) and new layouts aren't stuck in the mode.
-rex.action{
+rex.action {
   name  = "pane_mode_then",
   title = " ",
   args  = { action = "string" },
@@ -44,7 +43,7 @@ rex.bind("pane/=", "pane.balance")
 rex.bind("pane/z", "pane.zoom")
 
 -- One-shot actions (leave the mode first)
-rex.bind("pane/r", "pane_mode_then", { action = "pane.rename"})
+rex.bind("pane/r", "pane_mode_then", { action = "pane.rename" })
 rex.bind("pane/f", "pane_mode_then", { action = "pane.float" })
 rex.bind("pane/t", "pane_mode_then", { action = "pane.move_to_new_tab" })
 rex.bind("pane/shift+t", "pane_mode_then", { action = "pane.move_to_tab" })
@@ -55,7 +54,7 @@ rex.bind("shift+cmd+r", "session.rename")
 
 -- New session, then open the rename prompt so it gets a real name
 -- instead of a generated one.
-rex.action{
+rex.action {
   name  = "session_new_named",
   title = "New Named Session",
   run   = function(ctx)
@@ -105,11 +104,13 @@ done
       session_id = sid,
       bounds     = { 0.25, 0.4, 0.5, 0.12 },
       focus      = true,
-      layout     = { block = {
-        flavor  = "com.superlogical.terminal.shell",
-        label   = "name session",
-        options = { command = { "zsh", "-fc", script, "zsh", sid, prev } },
-      } },
+      layout     = {
+        block = {
+          flavor  = "com.superlogical.terminal.shell",
+          label   = "name session",
+          options = { command = { "zsh", "-fc", script, "zsh", sid, prev } },
+        }
+      },
     })
     rex.client.queue("session.select", { session_id = sid })
   end,

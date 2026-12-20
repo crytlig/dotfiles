@@ -1999,50 +1999,50 @@ url = "https://github.com/buildpacks/pack/releases/download/v0.40.11/pack-v0.40.
 url_api = "https://api.github.com/repos/buildpacks/pack/releases/assets/741477497"
 
 [[tools.pi]]
-version = "1.7.0"
+version = "1.10.0"
 backend = "aqua:earendil-works/pi"
-specifiers = ["1.7.0"]
+specifiers = ["1.10.0"]
 
 [tools.pi."platforms.linux-arm64"]
-checksum = "sha256:cd209cfc90fb94fb4b00ccd785a8d64a4a154f924e52f88febeb6cf36d5c9a24"
+checksum = "sha256:8a481b3a167f8442813e2263b1f6025a99480ac39b1d02f841b4627a8b2aaaba"
 checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243842"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551057"
 
 [tools.pi."platforms.linux-arm64-musl"]
-checksum = "sha256:cd209cfc90fb94fb4b00ccd785a8d64a4a154f924e52f88febeb6cf36d5c9a24"
+checksum = "sha256:8a481b3a167f8442813e2263b1f6025a99480ac39b1d02f841b4627a8b2aaaba"
 checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243842"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551057"
 
 [tools.pi."platforms.linux-x64"]
-checksum = "sha256:42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a"
+checksum = "sha256:9d3ab63c88f9974b74526b206592f50b2ef6e5858a5016d174a0234b28a6bd82"
 checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243839"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551058"
 
 [tools.pi."platforms.linux-x64-musl"]
-checksum = "sha256:42f7ed67e83f727fe51dd2746d50dc45c7d1784159a9518296a282402ac68f4a"
+checksum = "sha256:9d3ab63c88f9974b74526b206592f50b2ef6e5858a5016d174a0234b28a6bd82"
 checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-linux-x64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243839"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-linux-x64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551058"
 
 [tools.pi."platforms.macos-arm64"]
-checksum = "sha256:ff95a9ae160a55bb0417b35031a86c3fa52b39216999fba540b53568f2efc6eb"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-darwin-arm64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243847"
+checksum = "sha256:f62b267c3f5a47b5cf2c560f883b599f530be1729e5a33b4df4769e9b32b1f8f"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-arm64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551054"
 
 [tools.pi."platforms.macos-x64"]
-checksum = "sha256:427d03ed20d14ddeddbe610f56cc7a493f5880f5800e0ecae174284a0a9c4691"
+checksum = "sha256:ef00212bb6347f81c9c0ab1fde4d07ba958ffb26078e07e6c6202ab1907fe4e6"
 checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-darwin-x64.tar.gz"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243838"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-darwin-x64.tar.gz"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551063"
 
 [tools.pi."platforms.windows-x64"]
-checksum = "sha256:e98bb945fb7f6917a4bea1956759ce9faf07cf6bdd8c42bfef521eccf2276a17"
+checksum = "sha256:ebfb395df6253aebf410f1efb27c8bc763d126b525f6a6b0adef6b952e5761cb"
 checksum_source = "mise-versions"
-url = "https://github.com/earendil-works/pi/releases/download/v1.7.0/pi-windows-x64.zip"
-url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/801243908"
+url = "https://github.com/earendil-works/pi/releases/download/v1.10.0/pi-windows-x64.zip"
+url_api = "https://api.github.com/repos/earendil-works/pi/releases/assets/867551195"
 
 [[tools."pipx:mypy"]]
 version = "2.4.1"
@@ -2490,10 +2490,6 @@ provenance = "github-attestations"
 version = "1.13.1"
 backend = "aqua:tldr-pages/tlrc"
 specifiers = ["1.13.1"]
-unsupported_platforms = [
-    "linux-arm64",
-    "linux-arm64-musl",
-]
 
 [tools.tlrc."platforms.linux-x64"]
 checksum = "sha256:a0d7d963f2bced8a4fa7ab1a42f24140abdb40ba6033f0996dea2e826e341819"
