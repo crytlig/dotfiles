@@ -40,6 +40,11 @@ alias wtm='wt switch main'
 alias wtr='wt remove'
 alias wts='wt switch'
 
+# kube
+alias kdev='kubectl config use-context k8sdev'
+alias kpro='kubectl config use-context k8sprod'
+alias argo='argocd'
+
 myip() {
   local ip=$(curl -s icanhazip.com)
 
