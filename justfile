@@ -16,9 +16,11 @@ mise-upgrade:
 
 # macOS defaults
 # mru-spaces: MRU Space reordering breaks dinky's workspace numbering
+# usesNewQuickSwitcher: Go to Anything (cmd+p) is unavailable without it on Rex 1.0.2
 macos:
     defaults write com.apple.dock mru-spaces -bool false
     killall Dock
+    defaults write com.superlogical.rex Workspace.experiments.usesNewQuickSwitcher -bool true
 
 # Brew installation files for mac
 brew:
